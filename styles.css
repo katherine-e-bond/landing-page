@@ -82,5 +82,19 @@ header {
     align-self: flex-start;
 }
 
+.products img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
 
+.available h2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
 
+.available p {
+    font-size: 18px;
+    color: #1F2937;
+}
