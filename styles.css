@@ -3,29 +3,54 @@
     margin: 0;
     padding: 0;
 }
-/* add font family - from Google fonts */
 
+body {
+    font-family: 'roboto';
+}
 header {
     background-color: #1F2937;
-    width: 100%;
-    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+
 }
- img {
+.logo {
     height: 100px;
     width: 100px;
     object-fit: cover;
     border-radius: 50%;
+    margin: 10px 20px 10px 20px;
  }
 
-/* figure out how to divide the 4 sections, plus footer */
+ ul {
+    color: #E5E7EB;
+    font-size: 18px;
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+ }
 
-.intro-head {
+.intro {
+    background-color: #1F2937;
+    display: flex;
+}
+
+.intro h1 {
     color: #F9FAF8;
     font-size: 48px;
     font-weight: 900;
 }
 
-nav, .intro-p {
-    color: #E5E7EB;
+.intro p {
     font-size: 18px;
+    color: #E5E7EB;
 }
+
+.intro img {
+    width: 150px;
+    height: 100px;
+}
+
+
+
